@@ -1,0 +1,2 @@
+d /var/lib/coturn 0750 turnserver turnserver -
+z /etc/coturn/turnserver.conf 0640 root turnserver -
